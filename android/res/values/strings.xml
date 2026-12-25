@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">The Wild Sovereign</string>
+    <string name="game_url">https://play.unity.com/en/games/e91747ca-2989-440f-af73-a5673edc216c/the-wild-sovergin</string>
+    <string name="game_tamil_title">காட்டின் சக்கரவர்த்தி — வீரப்பன்</string>
+    <string name="game_genre">Open-World Stealth-Action • Historical Crime Drama</string>
+    <string name="game_setting">Sathyamangalam Forests, Tamil Nadu–Karnataka Border (1980s–2004)</string>
+    <string name="play_primary">PLAY NOW (WEBGPU)</string>
+    <string name="play_in_app">OPEN IN-APP PLAYER</string>
+    <string name="play_browser">OPEN IN SYSTEM BROWSER</string>
+    <string name="webgpu_note">Powered by Unity Spark Beta on Unity Play (18+). Launching in Chrome Custom Tabs is recommended for full WebGPU hardware support.</string>
+</resources>

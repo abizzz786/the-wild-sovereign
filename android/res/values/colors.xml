@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_black">#FF030907</color>
+    <color name="forest_deep">#FF081610</color>
+    <color name="forest_card">#FF0D2118</color>
+    <color name="gold">#FFD4AF66</color>
+    <color name="ivory">#FFF4EFE4</color>
+    <color name="muted">#FFA5B3AA</color>
+</resources>

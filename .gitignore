@@ -1,0 +1,5 @@
+android/build/
+android/*.jks
+*.keystore
+*.idsig
+.DS_Store
